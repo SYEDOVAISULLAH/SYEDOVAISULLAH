@@ -1,8 +1,8 @@
-### Hi, I'm Ovais 👋
+### Hi, Ovais here
 
 Backend & automation engineer at **Viral Verse**, where I've spent nearly 3 years running 20+ production automations (n8n, Make.com, Java). I'm also a CS student at Karachi University, based in Karachi 🇵🇰.
 
-🔨 **Currently building:** [web-server](https://github.com/insanekakarot/web-server), a server written from raw sockets in Python and Java with [@insanekakarot](https://github.com/insanekakarot). No frameworks. My part is the Java registration endpoint: token auth, a 4 KB body limit, and validation of every field with proper status codes (400 / 401 / 405 / 413).
+**Currently building:** [web-server](https://github.com/insanekakarot/web-server), a server written from raw sockets in Python and Java with [@insanekakarot](https://github.com/insanekakarot). No frameworks. My part is the Java registration endpoint: token auth, a 4 KB body limit, and validation of every field with proper status codes (400 / 401 / 405 / 413).
 
 ### Featured work
 
@@ -11,4 +11,4 @@ Backend & automation engineer at **Viral Verse**, where I've spent nearly 3 year
 
 **Stack:** Java · Spring Boot · PostgreSQL · n8n · REST/Webhooks · Docker · JavaScript · React
 
-📫 **Open to backend & automation roles.** [LinkedIn](https://www.linkedin.com/in/syed-ovais-ullah-b796892a7/) · [Email](mailto:syedovais831@gmail.com)
+**Open to backend & automation roles.** [LinkedIn](https://www.linkedin.com/in/syed-ovais-ullah-b796892a7/) · [Email](mailto:syedovais831@gmail.com)

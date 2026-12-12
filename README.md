@@ -1,52 +1,14 @@
-<h1 align="center">Hi, I'm Syed Ovaisullah 👋</h1>
-<h3 align="center">Java & Automation Engineer</h3>
+### Hi, I'm Ovais 👋
 
-<p align="center">
-  Building scalable Java backends and AI-powered automation pipelines that turn raw data into real decisions.
-</p>
+Backend & automation engineer at **Viral Verse**, where I've spent nearly 3 years running 20+ production automations (n8n, Make.com, Java). I'm also a CS student at Karachi University, based in Karachi 🇵🇰.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/syed-ovais-ullah-b796892a7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:syedovais831@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+🔨 **Currently building:** [web-server](https://github.com/insanekakarot/web-server), a server written from raw sockets in Python and Java with [@insanekakarot](https://github.com/insanekakarot). No frameworks. My part is the Java registration endpoint: token auth, a 4 KB body limit, and validation of every field with proper status codes (400 / 401 / 405 / 413).
 
----
+### Featured work
 
-## 🛠️ Tech Stack
+- **[Happenings: Event Dispatch](https://github.com/SYEDOVAISULLAH/Event-Management-System)**: an event-management system built for a real decor company. It covers bookings, inventory dispatch, staff, finance and invoices. I rewrote the backend from Node.js + Supabase to **Java 21 / Spring Boot** without changing the UI. [Live demo →](https://YOUR-PROJECT.vercel.app)
+- **Multi-language YouTube publishing pipeline**: a 140-node n8n workflow at Viral Verse that takes videos from production to upload in several languages with zero manual uploads, plus Java quality-control tools that check generated video before it ships.
 
-**Backend**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+**Stack:** Java · Spring Boot · PostgreSQL · n8n · REST/Webhooks · Docker · JavaScript · React
 
-**Database**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Automation & AI**
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Webhooks](https://img.shields.io/badge/Webhooks-333333?style=flat-square)
-![LLM APIs](https://img.shields.io/badge/LLM_Integrations-412991?style=flat-square)
-
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
----
-
-## 🚀 What I Build
-
-**📊 AI-Driven Analytics Dashboards**
-Java backends that aggregate high-volume transactional data, paired with React UIs and LLM integrations for real-time operational insights.
-`Java` · `React` · `PostgreSQL` · `LLM APIs`
-
-**⚙️ Production n8n Automations**
-Reliable data-sync pipelines between CRMs, custom databases, and cloud services, using webhooks, REST APIs, and custom JavaScript logic.
-`n8n` · `Webhooks` · `JavaScript` · `Redis` · `REST`
-
----
-
-## 📫 Let's Connect
-
-Open to backend, automation, and AI integration work.
-📧 [syedovais831@gmail.com](mailto:syedovais831@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/syed-ovais-ullah-b796892a7/)
+📫 **Open to backend & automation roles.** [LinkedIn](https://www.linkedin.com/in/syed-ovais-ullah-b796892a7/) · [Email](mailto:syedovais831@gmail.com)
